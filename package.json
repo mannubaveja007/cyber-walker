@@ -1,0 +1,59 @@
+{
+  "name": "cyber-walker",
+  "version": "2.1.0",
+  "description": "🛡️ AI-Powered Cybersecurity Vulnerability Scanner - Professional CLI tool for security analysis with awesome animations and developer experience",
+  "main": "bin/cyber-walker.js",
+  "type": "module",
+  "bin": {
+    "cyber-walker": "bin/cyber-walker.js",
+    "cw": "bin/cyber-walker.js"
+  },
+  "scripts": {
+    "start": "node bin/cyber-walker.js",
+    "scan": "node bin/cyber-walker.js scan",
+    "chat": "node bin/cyber-walker.js chat",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepublishOnly": "echo 'Publishing cyber-walker v2.1.0...'"
+  },
+  "keywords": [
+    "security",
+    "vulnerability",
+    "scanner",
+    "cybersecurity",
+    "owasp",
+    "ai",
+    "gemini",
+    "code-analysis",
+    "static-analysis",
+    "security-tools",
+    "penetration-testing",
+    "security-audit",
+    "cli",
+    "terminal",
+    "developer-tools",
+    "devtools"
+  ],
+  "author": "mannubaveja007 <bavejamannu@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mannubaveja007/cyber-walker.git"
+  },
+  "homepage": "https://github.com/mannubaveja007/cyber-walker#readme",
+  "bugs": {
+    "url": "https://github.com/mannubaveja007/cyber-walker/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@google/genai": "^1.22.0",
+    "chalk": "^5.6.2",
+    "cli-progress": "^3.12.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^14.0.1",
+    "glob": "^11.0.3",
+    "node-fetch": "^3.3.2",
+    "ora": "^9.0.0"
+  }
+}
